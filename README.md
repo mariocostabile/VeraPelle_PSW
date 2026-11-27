@@ -206,10 +206,11 @@ Configurare dalla console di amministrazione:
 
 ### 3. Backend
 
-Verificare in `VeraPelle/src/main/resources/application.yml` le credenziali del database e il percorso `app.uploads.dir`, poi:
+La password del database viene letta dalla variabile d'ambiente `DB_PASSWORD`. Verificare in `VeraPelle/src/main/resources/application.yml` utente del database e percorso `app.uploads.dir`, poi:
 
 ```bash
 cd VeraPelle
+export DB_PASSWORD=<password-postgres>
 ./mvnw spring-boot:run
 ```
 
