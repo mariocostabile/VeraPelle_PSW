@@ -231,7 +231,7 @@ L'applicazione sarà disponibile su `http://localhost:4200`.
 ## Limiti noti e sviluppi futuri
 
 - **Pagamento simulato**: il checkout usa uno stub; il passo successivo è l'integrazione con un provider reale (es. Stripe) tramite webhook.
-- **Configurazione esternalizzata**: credenziali DB e percorso upload sono in `application.yml`; vanno spostati in variabili d'ambiente o profili Spring.
+- **Configurazione esternalizzata**: URL del database e percorso upload sono ancora in `application.yml`; vanno spostati in variabili d'ambiente o profili Spring.
 - **Storage immagini**: attualmente su filesystem locale; in produzione andrebbe usato un object storage (S3 o equivalente).
 - **Test**: la copertura automatica è minima; servono test d'integrazione sul flusso carrello → ordine, in particolare sui casi di conflitto di versione.
 - **Containerizzazione**: un `docker-compose` con PostgreSQL, Keycloak e backend renderebbe l'avvio riproducibile con un solo comando.
