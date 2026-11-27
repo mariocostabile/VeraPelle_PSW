@@ -67,3 +67,6 @@ Thumbs.db
 
 # === File temporanei ===
 /tmp/
+
+# === Archivi ===
+*.zip
